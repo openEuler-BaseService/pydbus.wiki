@@ -1,4 +1,4 @@
-Welcome to the pyinotify wiki!
+Welcome to the pydbus wiki!
 
 鉴于上游社区长期无issue回复，问题解决以及PR合入，我们准备以openEuler的名义来维护这款软件，解决issue，并开发需求。
 
@@ -8,7 +8,7 @@ Since the upstream community has not responded to issues, resolved issues, or in
 
 First, we will analyze issues and PRs in the original upstream community and incorporate them into the warehouse. Then we will identify some actual application scenarios and enhance test cases for weak links.
 
-当社区积累足够多的改动时，我们将适时release新的版本，每两个版本之前的时间间隔大约为1年。
+当社区积累足够多的改动时，我们将适时release新的版本，每两个版本之间的时间间隔大约为1年。
 
 When the community accumulates enough changes, we will release the new version in due time. The interval between two versions is about one year.
 
